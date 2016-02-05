@@ -6,7 +6,7 @@ If you do not find what you need do not hesitate to contact me or open a [bug](h
 
 ## Introduction
 
-* Motivation
+* [Motivation](https://github.com/dejanfajfar/mongosetup.node/wiki/Motivation)
 * About
 * Get it running
 
