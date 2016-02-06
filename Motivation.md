@@ -26,8 +26,18 @@ Visible on the image above is a comparison between automated/scripted task execu
 
 The moral of the story is quite simple that a single manual task repetition is faster than scripting the task execution but if you have to repeat the task, the cost of repetition stays constant if manually executed and goes against 0 for scripted execution.
 
-The extra time put into writing the deployment scrip will pay for itself after the first cluster deployment. On the other hand if we would setup a mongodb cluster by hand we would introduce a delta betseen the servers because a small step gets forgotten. Even worse would be situation if with the inline setup through the application. In the last scenario we could not say which state which server has.
+The extra time put into writing the deployment scrip will pay for itself after the first cluster deployment. On the other hand if we would setup a mongodb cluster by hand we would introduce a delta between the servers because a small step gets forgotten. Even worse would be situation if with the inline setup through the application. In the last scenario we could not say which state which server has.
 
 ## Lower environment entropy
 
-TBD
+Because we can easily initialize and __update__ the required database. Differences between environments become smaller and easier to avoid. 
+
+No more time spend searching for the little difference in environment setup that causes major problems. If something does not work and you can not fix it in 5 minutes then just reinitialize the whole thing.
+
+# Do what you want to do!
+
+Do what you want, not what you have to.
+
+I believe that the minutes spend developing my idea should be spend developing my idea and not getting _stuff_ running.
+
+If I can get to the interesting part of development faster then that is what I want to do!
