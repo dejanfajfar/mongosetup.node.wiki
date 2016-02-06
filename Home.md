@@ -17,7 +17,7 @@ If you do not find what you need do not hesitate to contact me or open a [bug](h
 ## Database manager
 
 * [connectTo](https://github.com/dejanfajfar/mongosetup.node/wiki/Database-manager#connectto)
-* handleError
+* [handleError](https://github.com/dejanfajfar/mongosetup.node/wiki/Database-manager#handleerror)
 
 ## Collection manager
 
