@@ -14,6 +14,11 @@ If you do not find what you need do not hesitate to contact me or open a [bug](h
 * About
 * Get it running
 
+## Database manager
+
+* connectTo
+* handleError
+
 ## Collection manager
 
 * useCollection
