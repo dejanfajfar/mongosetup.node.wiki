@@ -22,3 +22,4 @@ If you do not find what you need do not hesitate to contact me or open a [bug](h
 ## Collection manager
 
 * useCollection
+* insertOne
