@@ -21,5 +21,5 @@ If you do not find what you need do not hesitate to contact me or open a [bug](h
 
 ## Collection manager
 
-* useCollection
-* insertOne
+* [useCollection](https://github.com/dejanfajfar/mongosetup.node/wiki/CollectionManagers#usecollection)
+* [insertOne](https://github.com/dejanfajfar/mongosetup.node/wiki/CollectionManagers#insertone)
