@@ -36,15 +36,15 @@ Any object that should be inserted into the collection
 
 ## Usage
 
-var mongosetup = require('mongosetup');
-var cp = mongoSetup.collectionPromises;
+    var mongosetup = require('mongosetup');
+    var cp = mongoSetup.collectionPromises;
 
-var connectionData = {
-  connectionString: "mongodb://localhost:27017/TestDB"
-};
+    var connectionData = {
+      connectionString: "mongodb://localhost:27017/TestDB"
+    };
 
-mongosetup
-.connectTo(connectionData)
-.then(cp.useCollection('MyCollection'))
-.then(cp.insertOne({name: "Me"}))
-.catch(mongosetup.handleError());
+    mongosetup
+    .connectTo(connectionData)
+    .then(cp.useCollection('MyCollection'))
+    .then(cp.insertOne({name: "Me"}))
+    .catch(mongosetup.handleError());
