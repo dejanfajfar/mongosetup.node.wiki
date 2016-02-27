@@ -6,7 +6,7 @@ __mongosetup.node__ is a node.js package with minimal dependencies that enables 
 
 Setting up the mongodb database using __mongosetup.node__ is somewhat equal to using a setup script but you can run it without having the mongodb runtime installed on your environment. 
 
-All you need is a running node.js installation and the setup "script" and you are ready to run. A short description of how to do this can be found in our [quick start guide](https://github.com/dejanfajfar/mongosetup.node/wiki/QuickStart).
+All you need is a running node.js installation and the setup "script" and you are ready to run. A short description of how to do this can be found in our [quick start guide](https://github.com/dejanfajfar/mongosetup.node/wiki/Quick-Start).
 
 # Disadvantages of using mongosetup.node
 
