@@ -12,7 +12,7 @@ If you do not find what you need do not hesitate to contact me or open a [bug](h
 
 * [Motivation](https://github.com/dejanfajfar/mongosetup.node/wiki/Motivation)
 * [About](https://github.com/dejanfajfar/mongosetup.node/wiki/About)
-* [Quick Start](https://github.com/dejanfajfar/mongosetup.node/wiki/QuickStart)
+* [Quick Start](https://github.com/dejanfajfar/mongosetup.node/wiki/Quick-Start)
 
 ## Database manager
 
