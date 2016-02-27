@@ -11,8 +11,8 @@ If you do not find what you need do not hesitate to contact me or open a [bug](h
 ## Introduction
 
 * [Motivation](https://github.com/dejanfajfar/mongosetup.node/wiki/Motivation)
-* About
-* Get it running
+* [About](https://github.com/dejanfajfar/mongosetup.node/wiki/About)
+* [Quick Start](https://github.com/dejanfajfar/mongosetup.node/wiki/QuickStart)
 
 ## Database manager
 
